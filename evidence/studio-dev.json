@@ -1,0 +1,13 @@
+{
+  "chain": 61997,
+  "contract": "0xd27cDcE1c7BF5b1D6c97Bda1C9eee83F23a2f12C",
+  "deploy": "0x1d67d6bf29166d6ee61260d11c42d0ed23413dce7ea187eaa78689c538a2c0c2",
+  "record": "0x13259723c24d5c9709f1d2dc5e4b702d68faa2b051d1e44c3c959e9e755115e4",
+  "region": "taiwan",
+  "day": "2024-04-03",
+  "revision": 1,
+  "count": 20,
+  "m6_plus": 1,
+  "peak_milli": 6400,
+  "digest": "211135c1f194bd2941d567795c8967efb3cc8e49b4643902ded5f2073e7ac029"
+}

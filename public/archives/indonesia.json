@@ -1,0 +1,28 @@
+{
+  "kind": "ARCHIVE_NOT_LIVE",
+  "capturedAt": "2026-12-08T04:17:40.350Z",
+  "chain": 61997,
+  "contract": "0xd27cDcE1c7BF5b1D6c97Bda1C9eee83F23a2f12C",
+  "deployReceipt": {
+    "hash": "0x1d67d6bf29166d6ee61260d11c42d0ed23413dce7ea187eaa78689c538a2c0c2",
+    "status": "FINALIZED",
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "recordReceipt": {
+    "hash": "0x575864b94e40a70ec0efb83dde5b6f2e9fa7898dcd52bbc54ee5bc4317e3c538",
+    "status": "FINALIZED",
+    "execution": "FINISHED_WITH_RETURN",
+    "contract": "0xd27cDcE1c7BF5b1D6c97Bda1C9eee83F23a2f12C"
+  },
+  "report": {
+    "count": 0,
+    "day": "2024-01-02",
+    "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "events": [],
+    "m6_plus": 0,
+    "peak_milli": 0,
+    "region": "indonesia",
+    "revision": 1,
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&starttime=2024-01-02T00:00:00.000Z&endtime=2024-01-02T23:59:59.999Z&minlatitude=-12&maxlatitude=6&minlongitude=94&maxlongitude=142&minmagnitude=5&orderby=time-asc&limit=51"
+  }
+}

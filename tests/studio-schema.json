@@ -1,0 +1,62 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "latest_revision": {
+      "params": [
+        [
+          "region",
+          "string"
+        ],
+        [
+          "day",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "record": {
+      "params": [
+        [
+          "region",
+          "string"
+        ],
+        [
+          "day",
+          "string"
+        ],
+        [
+          "expected_revision",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "report": {
+      "params": [
+        [
+          "region",
+          "string"
+        ],
+        [
+          "day",
+          "string"
+        ],
+        [
+          "revision",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    }
+  }
+}

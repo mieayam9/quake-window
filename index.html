@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Reproducible historical earthquake snapshots on GenLayer."><title>Quake Window</title></head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">∿</span> Quake Window</div><span class="badge">GENLAYER STUDIO DEV / 61997</span></header>
+<main>
+<section class="hero"><p class="eyebrow">01 / SEISMIC ARCHIVE</p><h1>A shared record of a day’s earthquakes.</h1><p>GenLayer validators read the USGS catalog independently and agree on the event IDs, times and magnitudes before a snapshot can be recorded.</p><div class="notice">Historical screening only. Not an early warning or an official safety assessment.</div></section>
+<nav class="examples" aria-label="Finalized examples" hidden id="examples">
+<strong>Open a finalized example</strong>
+<p>No login or wallet needed. Both links read the snapshot directly from Studio Dev.</p>
+<div id="example-links"></div>
+<p class="source-links"><a href="https://github.com/mieayam9/quake-window">Source and verification guide</a></p>
+<details class="archive-links">
+<summary>Archived evidence (not live data)</summary>
+<p>These files preserve a copy of each previously finalized report and its receipt identifiers, even if Studio Dev resets.</p>
+<ul><li><a href="/archives/taiwan.json">Taiwan archived record and receipt (JSON)</a></li><li><a href="/archives/indonesia.json">Indonesia archived record and receipt (JSON)</a></li></ul>
+</details>
+</nav>
+<aside class="read-status" aria-label="Live data status">
+<p id="status" role="status" aria-live="polite">Enter a deployed contract address to read without a wallet. Recording is restricted to its operator.</p>
+<div id="receipt"></div>
+<p id="live-unavailable" hidden>The live report is unavailable. This does not mean the count is zero. For the two examples, use the archived evidence above.</p>
+</aside>
+<section class="desk" id="results" hidden>
+<div class="section-title"><h2>Finalized snapshot</h2><span id="identity"></span></div>
+<div class="metrics" id="metrics"></div>
+<aside class="catalog-note" id="indonesia-context" hidden aria-labelledby="catalog-title">
+<h3 id="catalog-title">USGS: 0 matches at M≥5.0</h3>
+<p>This is a USGS catalog result for 2 January 2024 UTC (starting at 07:00 WIB), in the box 12°S–6°N, 94°E–142°E. The box is not Indonesia’s national boundary. Zero matches does not mean no earthquakes occurred.</p>
+<p>Near Kupang, at about 11:46 WIB that day, <a href="https://stamet-tanjungpinang.bmkg.go.id/wp-content/uploads/2024/02/Buletin-Meteorologi-Edisi-Februari-2024.pdf#page=19" target="_blank" rel="noopener noreferrer">BMKG lists M5.1</a>. A <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000m12y/executive" target="_blank" rel="noopener noreferrer">nearby USGS event at the same time is listed as M4.9</a>, below this demo’s cutoff. This comparison is context, not a second input to the contract.</p>
+</aside>
+<p class="digest">Snapshot SHA-256 <code id="digest"></code></p>
+<p class="links"><a id="source" target="_blank" rel="noopener noreferrer">View USGS query</a> <a id="explorer" target="_blank" rel="noopener noreferrer">View contract</a> <a id="permalink">Link to this revision</a></p>
+<div class="table-frame"><table><thead><tr><th>USGS ID</th><th>Time (UTC)</th><th>Magnitude</th></tr></thead><tbody id="events"></tbody></table></div>
+</section>
+<details class="desk advanced" id="advanced">
+<summary>Advanced: choose a window or record a new snapshot</summary>
+<p class="advanced-help">Reading does not require a wallet. Only the contract operator can record a snapshot on Studio Dev.</p>
+<form id="query">
+<label class="wide">Studio Dev contract address<input id="address" placeholder="0x…" required pattern="0x[0-9a-fA-F]{40}" spellcheck="false"></label>
+<label>Region<select id="region"><option value="taiwan">Taiwan · catalog box</option><option value="japan">Japan · catalog box</option><option value="indonesia">Indonesia · catalog box</option></select></label>
+<label>UTC day<input id="day" type="date" min="2000-01-01" max="2025-12-31" value="2024-04-03" required></label>
+<label>Revision (optional)<input id="revision" type="number" min="1" step="1" max="999999999" placeholder="Latest"></label>
+<div class="actions wide"><button type="submit">Read finalized record</button><button id="record" type="button" class="outline" disabled>Record via wallet</button></div>
+</form>
+</details>
+</main><footer>Independent project built on GenLayer. Data: USGS Earthquake Catalog.</footer>
+<script type="module" src="/src/app.js"></script>
+</body></html>

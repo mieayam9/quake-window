@@ -1,0 +1,129 @@
+{
+  "kind": "ARCHIVE_NOT_LIVE",
+  "capturedAt": "2026-12-08T04:17:40.350Z",
+  "chain": 61997,
+  "contract": "0xd27cDcE1c7BF5b1D6c97Bda1C9eee83F23a2f12C",
+  "deployReceipt": {
+    "hash": "0x1d67d6bf29166d6ee61260d11c42d0ed23413dce7ea187eaa78689c538a2c0c2",
+    "status": "FINALIZED",
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "recordReceipt": {
+    "hash": "0x13259723c24d5c9709f1d2dc5e4b702d68faa2b051d1e44c3c959e9e755115e4",
+    "status": "FINALIZED",
+    "execution": "FINISHED_WITH_RETURN",
+    "contract": "0xd27cDcE1c7BF5b1D6c97Bda1C9eee83F23a2f12C"
+  },
+  "report": {
+    "count": 20,
+    "day": "2024-04-03",
+    "digest": "211135c1f194bd2941d567795c8967efb3cc8e49b4643902ded5f2073e7ac029",
+    "events": [
+      [
+        "us7000mbhd",
+        1712102971012,
+        5000
+      ],
+      [
+        "us7000m9gc",
+        1712103085266,
+        6400
+      ],
+      [
+        "us7000mbhx",
+        1712103436083,
+        5100
+      ],
+      [
+        "us7000mbfm",
+        1712103457240,
+        5200
+      ],
+      [
+        "us7000mbfg",
+        1712104272301,
+        5000
+      ],
+      [
+        "us7000m9gh",
+        1712104536982,
+        5600
+      ],
+      [
+        "us7000m9gm",
+        1712105035100,
+        5300
+      ],
+      [
+        "us7000m9gp",
+        1712105204732,
+        5600
+      ],
+      [
+        "us7000m9gx",
+        1712105446898,
+        5200
+      ],
+      [
+        "us7000mbeu",
+        1712106072630,
+        5000
+      ],
+      [
+        "us7000m9h5",
+        1712106577061,
+        5200
+      ],
+      [
+        "us7000m9h7",
+        1712107061291,
+        5000
+      ],
+      [
+        "us7000mbey",
+        1712107171837,
+        5100
+      ],
+      [
+        "us7000m9h9",
+        1712108375045,
+        5300
+      ],
+      [
+        "us7000mbfv",
+        1712108387928,
+        5700
+      ],
+      [
+        "us7000m9hh",
+        1712108978775,
+        5100
+      ],
+      [
+        "us7000m9hk",
+        1712109237455,
+        5100
+      ],
+      [
+        "us7000m9hp",
+        1712110476488,
+        5700
+      ],
+      [
+        "us7000mbf5",
+        1712111007076,
+        5000
+      ],
+      [
+        "us7000m9ht",
+        1712111296568,
+        5100
+      ]
+    ],
+    "m6_plus": 1,
+    "peak_milli": 6400,
+    "region": "taiwan",
+    "revision": 1,
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&starttime=2024-04-03T00:00:00.000Z&endtime=2024-04-03T23:59:59.999Z&minlatitude=21&maxlatitude=27&minlongitude=119&maxlongitude=124&minmagnitude=5&orderby=time-asc&limit=51"
+  }
+}
